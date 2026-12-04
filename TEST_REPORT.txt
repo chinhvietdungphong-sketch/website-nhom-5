@@ -1,0 +1,58 @@
+BÁO CÁO KIỂM THỬ TOÀN DIỆN — WEBSITE_NGANH_DIEN_FINAL
+Ngày kiểm thử: 04/12/2026
+Môi trường kiểm thử: Linux Sandbox (Python 3, BeautifulSoup4, Node.js)
+
+Ghi chú trung thực:
+- Không cài đặt Macromedia Dreamweaver 8 / MX 2004 trên máy chủ kiểm thử.
+- Trình duyệt Chromium headless trong container bị chặn bởi chính sách sandbox (lỗi dbus/GPU), nên việc dựng hình trực quan trên trình duyệt và Design View của Dreamweaver 8 được ghi rõ là NOT TESTED.
+
+================================================================================
+BẢNG KIỂM THỬ 14 HẠNG MỤC BẮT BUỘC
+================================================================================
+1. KT01 | Tất cả trang HTML (31 trang) | PASS
+   - Mô tả/Sửa: Rà soát đủ 31 file HTML (index.html, 28 trang trong pages/, 2 trang docs/). Thụt lề rõ ràng, không nén một dòng, HTML 4.01 Transitional, mỗi trang có <title> và <meta description> riêng.
+   - Bằng chứng: Kiểm tra tự động bằng Python + BeautifulSoup4 trên 31/31 file.
+
+2. KT02 | Tất cả đường dẫn nội bộ (1868 tham chiếu) | PASS
+   - Mô tả/Sửa: Đổi toàn bộ sang đường dẫn tương đối; không có đường dẫn tuyệt đối (C:\, /working_dir).
+   - Bằng chứng: 0 liên kết gãy.
+
+3. KT03 | Tất cả hình ảnh (42 ảnh thực hành + 5 ảnh nhóm + 5 nền + 2 logo SVG) | PASS
+   - Mô tả/Sửa: Bỏ ảnh .webp cũ; giữ nguyên 42 ảnh gốc và phân bổ vào đúng các trang chuyên đề (index, tong-quan, dien-cong-nghiep, dien-lanh, do-luong, may-dien, ky-hieu, an-toan, lap-dat, thuc-hanh); thêm mô tả công việc và thái độ học tập trung thực.
+   - Bằng chứng: 100% file ảnh tồn tại và có thuộc tính alt.
+
+4. KT04 | Font chữ và mã hóa tiếng Việt (UTF-8) | PASS
+   - Mô tả/Sửa: Loại bỏ font viết tay (Patrick Hand) khỏi nội dung học thuật; khai báo đầy đủ cả Latin và Vietnamese cho Be Vietnam Pro và Barlow Condensed, kèm fallback Segoe UI, Tahoma, Arial, Georgia.
+   - Bằng chứng: 0 ký tự lỗi U+FFFD; 19/19 url() trong CSS hợp lệ.
+
+5. KT05 | Tràn viền và bố cục | PASS (Kiểm tra tĩnh CSS) / NOT TESTED (Render trình duyệt)
+   - Mô tả/Sửa: Bỏ trick font-size:0, bỏ background-attachment:fixed, chuyển thẻ lưới sang inline-block căn đỉnh, thêm word-wrap/overflow-wrap và cuộn ngang bảng .table-wrap.
+   - Bằng chứng: Rà soát mã CSS; cần mở trình duyệt thực tế tại 1366/1024/768/390/360px để nghiệm thu hình ảnh cuối.
+
+6. KT06 | Lỗi CSS & tương thích trình duyệt cũ | PASS (Kiểm tra tĩnh)
+   - Mô tả/Sửa: CSS 2.1 làm nền tảng, thêm màu đặc fallback trước rgba(), media queries cho tablet (<=1080px) và mobile (<=960px).
+
+7. KT07 | Lỗi JavaScript (8 tệp ES3/ES5 thuần) | PASS
+   - Mô tả/Sửa: Bổ sung js/bg-effect.js (hiệu ứng sóng 3 pha & hạt điện nhẹ trên <canvas> ngoài khung trang, tự bỏ qua nếu trình duyệt cũ không hỗ trợ).
+   - Bằng chứng: 8/8 tệp JS vượt qua kiểm tra cú pháp node --check.
+
+8. KT08 | Chức năng Tìm kiếm không dấu | PASS (Node.js VM)
+   - Bằng chứng: js/site-data.js lập chỉ mục 28 trang; kiểm tra tìm 'dinh luat ohm' trả kết quả đúng, từ khóa không tồn tại trả 0.
+
+9. KT09 | Trắc nghiệm 20 câu 3 mức độ | PASS (Node.js VM)
+   - Bằng chứng: Đủ 20 câu (Cơ bản 7, Trung cấp 7, Vận dụng 6), chấm điểm, giải thích và làm lại.
+
+10. KT10 | Thư viện ảnh & Lightbox | PASS (Kiểm tra tĩnh & JS)
+    - Bằng chứng: 42 ảnh phân 3 nhóm lọc + tìm nhanh + Lightbox phóng to/Prev/Next/Esc.
+
+11. KT11 | Biểu mẫu Liên hệ & Góp ý | PASS (Kiểm tra tĩnh & JS)
+    - Bằng chứng: Kiểm tra dữ liệu hợp lệ, không giả báo đã gửi, chỉ tạo bản nháp mailto:chinhvietdungphong@gmail.com và hiển thị khung sao chép.
+
+12. KT12 | Khả năng chạy offline | PASS
+    - Bằng chứng: Không dùng CDN hay framework ngoài; mọi font, ảnh, CSS, JS lưu cục bộ. (Các link video ngoài ghi rõ cần Internet).
+
+13. KT13 | Sao chép dự án sang thư mục khác | PASS
+    - Bằng chứng: Copy toàn bộ sang thư mục tạm khác: 0 đường dẫn tuyệt đối, 0 liên kết hỏng.
+
+14. KT14 | Mở và chỉnh sửa trong Macromedia Dreamweaver 8 | NOT TESTED
+    - Lý do: Không có phần mềm Dreamweaver 8 trên môi trường kiểm thử. Mã nguồn đã tuân thủ HTML 4.01 Transitional, CSS 2.1 và ES3/ES5 để mở/sửa trực tiếp trong chế độ Code/Split.

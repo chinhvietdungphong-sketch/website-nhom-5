@@ -1,0 +1,107 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="vi">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trang góp ý hoàn thiện nội dung giới thiệu ngành Điện công nghiệp, Điện lạnh và giao diện website.">
+  <title>Góp ý | KHOA ĐIỆN — Giới thiệu Ngành nghề</title>
+  <link rel="icon" type="image/svg+xml" href="../images/logo-khoa-dien.svg">
+  <link rel="stylesheet" type="text/css" href="../css/style.css">
+</head>
+<body>
+<canvas id="bg-canvas"></canvas>
+<div id="page">
+  <div id="topline">
+    <a name="top"></a>
+    <div class="topline-left">CHUYÊN TRANG GIỚI THIỆU NGÀNH ĐIỆN &bull; ĐIỆN CÔNG NGHIỆP &amp; ĐIỆN LẠNH</div>
+    <div class="topline-right">
+      <a href="../pages/tim-kiem.html">Tìm kiếm</a>
+      <a href="../pages/trien-vong-nghe.html">Nghề nghiệp</a>
+      <a href="../pages/gop-y.html">Góp ý</a>
+      <a href="../pages/lien-he.html">Liên hệ</a>
+    </div>
+  </div>
+
+  <div id="masthead">
+    <div class="brand">
+      <a href="../index.html">
+        <span class="brand-logo"><img src="../images/logo-khoa-dien.svg" alt="Logo Khoa Điện"></span>
+        <span class="brand-text">
+          <b>KHOA ĐIỆN</b>
+          <small>Giới thiệu chuyên ngành Điện công nghiệp &amp; Điện lạnh</small>
+          <span class="brand-motto">Kiến thức &bull; Sáng tạo &bull; Phát triển</span>
+        </span>
+      </a>
+    </div>
+    <form class="header-search" action="../pages/tim-kiem.html" method="get">
+      <input id="qtop" type="text" name="q" value="" placeholder="Tìm chuyên ngành, thiết bị, ảnh...">
+      <input type="submit" value="Tìm">
+    </form>
+  </div>
+
+  <div class="nav-wrap">
+    <button id="nav-toggle" class="nav-toggle" type="button">&#9776; Menu Khoa Điện</button>
+    <ul id="main-nav" class="nav">
+        <li><a href="../index.html">Trang chủ</a></li>
+        <li><a href="../pages/tong-quan.html">Tổng quan ngành Điện</a></li>
+        <li><a href="../pages/dien-cong-nghiep.html">Điện công nghiệp</a></li>
+        <li><a href="../pages/dien-lanh.html">Điện lạnh</a></li>
+        <li><a href="../pages/thuc-hanh.html">Xưởng thực hành</a></li>
+        <li><a href="../pages/thu-vien-hinh-anh.html">Thư viện ảnh (42)</a></li>
+        <li><a href="../pages/lien-he.html" class="active">Liên hệ & Góp ý</a></li>
+    </ul>
+  </div>
+
+  <div id="main-wrap">
+<div class="crumb"><a href="../index.html">Trang chủ</a> / Góp ý</div>
+<div class="page-banner"><span class="eyebrow">Đóng góp hoàn thiện</span><h1>Góp ý cải thiện website</h1><p>Mọi góp ý giúp hoàn thiện chính xác hơn phần giới thiệu ngành Điện công nghiệp, Điện lạnh và hình ảnh thực tế.</p></div>
+<div class="section section-contact">
+  <div class="info-panel">
+    <strong>Cơ chế biểu mẫu:</strong> Website chạy tĩnh trên trình duyệt, không có máy chủ lưu dữ liệu. Khi nhấn gửi, hệ thống chỉ kiểm tra dữ liệu và tạo bản nháp email tới <a href="mailto:chinhvietdungphong@gmail.com">chinhvietdungphong@gmail.com</a>.
+  </div>
+  <form id="feedback-form" class="feedback-form" action="#" method="post">
+    <label for="fb-name">Họ tên (*)</label><input id="fb-name" type="text" placeholder="Nhập họ tên">
+    <label for="fb-email">Email (*)</label><input id="fb-email" type="text" placeholder="vi-du@gmail.com">
+    <label for="fb-topic">Chuyên mục góp ý</label>
+    <select id="fb-topic"><option value="Nội dung Điện công nghiệp / Điện lạnh">Nội dung Điện công nghiệp / Điện lạnh</option><option value="Hình ảnh & Chú thích">Hình ảnh &amp; Chú thích</option><option value="Giao diện & Trình duyệt">Giao diện &amp; Trình duyệt</option></select>
+    <label for="fb-message">Nội dung góp ý (*)</label><textarea id="fb-message" rows="5" placeholder="Nhập chi tiết góp ý..."></textarea>
+    <p style="margin-top:10px;"><label style="font-weight:normal;cursor:pointer;"><input id="fb-ack" type="checkbox"> Tôi hiểu đây là website tĩnh chỉ tạo bản nháp email, không tự động gửi hay lưu dữ liệu.</label></p>
+    <p style="margin-top:14px;"><button class="button" type="submit">TẠO BẢN NHÁP GÓP Ý</button> <button id="fb-clear" class="outline-button" type="button">Xóa</button></p>
+  </form>
+  <div id="mail-note"></div>
+</div>
+  </div>
+
+  <div id="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Dự Án Giới Thiệu Ngành Điện</h4>
+        <p>Website giới thiệu tổng quan Khoa Điện với hai chuyên ngành nòng cốt: <strong>Điện công nghiệp</strong> và <strong>Điện lạnh</strong>, cùng tư liệu hình ảnh thực tế tại xưởng.</p>
+        <p><strong>Lưu ý:</strong> Đây là đồ án môn Thiết kế Web, không phải cổng thông tin hay trang quảng bá chính thức của bất kỳ đơn vị nào.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Thông Tin Liên Hệ Đồ Án</h4>
+        <p><strong>Địa chỉ:</strong> 54/30 Đường Phan Chu Trinh, phường 3, thành phố Bảo Lộc, tỉnh Lâm Đồng</p>
+        <p><strong>Điện thoại:</strong> <a href="tel:0386083805">0386083805</a></p>
+        <p><strong>Email nhóm:</strong> <a href="mailto:chinhvietdungphong@gmail.com">chinhvietdungphong@gmail.com</a></p>
+        <p><small>(Email của nhóm thực hiện đồ án, không phải email chính thức của nhà trường)</small></p>
+      </div>
+      <div class="footer-col last">
+        <h4>Chuyên Trang Nội Dung</h4>
+        <p><a href="../pages/dien-cong-nghiep.html">Điện công nghiệp</a> &middot; <a href="../pages/may-dien-quan-day.html">Máy điện</a> &middot; <a href="../pages/tu-dien-khi-cu.html">Tủ điện</a></p>
+        <p><a href="../pages/dien-lanh.html">Điện lạnh</a> &middot; <a href="../pages/he-thong-lanh-dieu-hoa.html">Hệ thống lạnh</a> &middot; <a href="../pages/kho-lanh-cong-nghiep.html">Kho lạnh</a></p>
+        <p><a href="../pages/he-thong-cung-cap-dien.html">Cung cấp điện</a> &middot; <a href="../pages/tu-dong-hoa-plc.html">Tự động hóa</a> &middot; <a href="../pages/do-luong-kiem-tra.html">Đo lường</a></p>
+        <p><a href="../pages/thu-vien-hinh-anh.html">Thư viện 42 ảnh</a> &middot; <a href="../pages/an-toan-dien.html">An toàn điện</a> &middot; <a href="../pages/tai-lieu-tham-khao.html">Nguồn</a></p>
+        <p><a href="../pages/lien-he.html">Liên hệ</a> &middot; <a href="../pages/gop-y.html">Góp ý</a> &middot; <a href="#top">Đầu trang &uarr;</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Đồ án Website Giới thiệu Ngành Điện &bull; HTML 4.01 / CSS 2.1 / JavaScript thuần tương thích Dreamweaver 8 / MX 2004.
+    </div>
+  </div>
+</div>
+  <script type="text/javascript" src="../js/main.js"></script>
+  <script type="text/javascript" src="../js/bg-effect.js"></script>
+  <script type="text/javascript" src="../js/feedback.js"></script>
+</body>
+</html>

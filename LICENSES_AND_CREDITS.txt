@@ -1,0 +1,39 @@
+NGUỒN TÀI LIỆU THAM KHẢO & BẢN QUYỀN HÌNH ẢNH
+Ngày đối chiếu: 03/12/2026
+
+I. HÌNH ẢNH TƯ LIỆU (42 ẢNH)
+- 31 ảnh trong images/school/ (anh01.jpg - anh31.jpg) và 11 ảnh trong images/supplementary/ (bo-sung-01.jpg - bo-sung-11.jpg) đều do người dùng/nhóm thực hiện cung cấp.
+- Toàn bộ ảnh gốc được giữ nguyên không cắt ghép làm sai lệch thiết bị hay thao tác.
+- Chú thích ảnh chỉ mô tả những gì quan sát được trực tiếp; không suy đoán model máy, tên người hay vai trò chưa xác minh.
+- Không sử dụng ảnh bên thứ ba chưa rõ giấy phép.
+
+II. NGUỒN KIẾN THỨC KỸ THUẬT & AN TOÀN ĐIỆN
+1. OpenStax — University Physics Volume 2 (CC BY 4.0)
+   - Ohm's Law: https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law
+   - Electrical Energy and Power: https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power
+   - Resistors in Series and Parallel: https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel
+   - Kirchhoff's Rules: https://openstax.org/books/university-physics-volume-2/pages/10-3-kirchhoffs-rules
+   - Electrical Measuring Instruments: https://openstax.org/books/university-physics-volume-2/pages/10-4-electrical-measuring-instruments
+
+2. Khan Academy — Electrical Engineering
+   - Course: https://www.khanacademy.org/science/electrical-engineering
+   - Electric current (YouTube): https://www.youtube.com/watch?v=ZRLXDiiUv8Q
+   - Voltage intuition (YouTube): https://www.youtube.com/watch?v=k9SwNST1eW0
+   - Circuit terminology (YouTube): https://www.youtube.com/watch?v=cMUWA7ZSPCU
+
+3. OSHA (U.S. Occupational Safety and Health Administration)
+   - Control of Hazardous Energy (LOTO) 29 CFR 1910.147: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147
+   - Overview: https://www.osha.gov/control-hazardous-energy
+   - Electrical Standards Subpart S: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910SubpartS
+
+4. Tài liệu kỹ thuật hãng & cơ quan năng lượng
+   - Schneider Electric Electrical Installation Guide: https://www.electrical-installation.org/enwiki/General_rules_of_electrical_installation_design
+   - Schneider Electric Motor Protection Coordination: https://www.se.com/eg/en/download/document/LVED250601EN/
+   - Fluke Digital Multimeter Safety: https://www.fluke.com/en-us/learn/blog/safety/multimeter-guide
+   - Siemens Motor Documentation: https://support.industry.siemens.com/cs/attachments/109789907/A6V10427054.pdf
+   - Siemens SCE S7-1200 Training: https://www.automation.siemens.com/sce-static/learning-training-documents/tia-portal/hw-config-s7-1200/sce-011-101-hardware-configuration-s7-1200-r1709-en.pdf
+   - Danfoss Industrial Refrigeration Application Handbook: https://www.danfoss.com/en-gb/industries/refrigeration-and-air-conditioning/dcs/industrial-refrigeration/industrial-refrigeration-application-handbook/
+   - U.S. DOE Solar Photovoltaic Cell Basics: https://www.energy.gov/cmei/systems/solar-photovoltaic-cell-basics
+   - U.S. DOE How Do Wind Turbines Work: https://www.energy.gov/cmei/systems/how-do-wind-turbines-work
+   - Tập đoàn Điện lực Việt Nam (EVN): https://www.evn.com.vn/
+   - International Electrotechnical Commission (IEC): https://www.iec.ch/
